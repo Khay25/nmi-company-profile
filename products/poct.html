@@ -142,14 +142,20 @@
 
     </div>
     
-    <!-- Sub-Category Anchor Tabs -->
-    <div id="hero-tabs-container" class="text-center mt-4">
-        <a href="#blood-gas" class="text-info fw-bold text-decoration-none fs-5 me-3 pb-1 border-bottom border-info border-2">Blood Gas</a>
-        <span class="text-muted">•</span>
-        <a href="#blood-sampler" class="text-muted fw-semibold text-decoration-none fs-5 ms-3">Blood Sampler</a>
+    <!-- Sub-Category Tab Switcher (EDAN Style) -->
+<div class="container-fluid py-4 bg-white">
+    <div class="container">
+        <div class="d-flex justify-content-center align-items-center gap-3">
+            <a href="javascript:void(0);" id="tab-btn-blood-gas" onclick="switchPoctTab('blood-gas')" class="fw-bold text-decoration-none pb-1" style="color: #00b4d8; border-bottom: 2px solid #00b4d8;">
+                Blood Gas
+            </a>
+            <span class="text-muted">&bull;</span>
+            <a href="javascript:void(0);" id="tab-btn-blood-sampler" onclick="switchPoctTab('blood-sampler')" class="fw-semibold text-decoration-none pb-1 text-secondary" style="border-bottom: 2px solid transparent;">
+                Blood Sampler
+            </a>
+        </div>
     </div>
 </div>
-<!-- Unified Product Hero Section End -->
 <!-- ==========================================
      BLOOD GAS ANALYZERS (i1500, i20, i15)
      ========================================== -->
