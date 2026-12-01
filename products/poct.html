@@ -274,24 +274,11 @@
 </div>
 
 <!-- ==========================================
-     BLOOD SAMPLER & CONSUMABLES SECTION
+     TAB 2: BLOOD SAMPLER (Empty Placeholder Container)
      ========================================== -->
-<div id="blood-sampler" class="container-fluid py-5" style="background-color: #f8fafc;">
-    <div class="container py-3">
-        <div class="row align-items-center g-4">
-            <div class="col-lg-8">
-                <h6 class="text-uppercase fw-bold mb-2" style="color: #00b4d8; letter-spacing: 1.5px;">CONSUMABLES &amp; ACCESSORIES</h6>
-                <h3 class="fw-bold text-dark mb-3" style="font-family: Georgia, serif;">Arterial Blood Sampler &amp; Test Cartridges</h3>
-                <p class="text-muted mb-0" style="line-height: 1.7;">
-                    PT Nusantara Medcare Indonesia juga menyediakan kebutuhan lengkap reagen, multi-parameter test cartridges (BG3, BG8, BG10, BC4), serta Arterial Blood Gas (ABG) Sampler syringe yang kompatibel untuk seluruh seri EDAN i1500, i20, dan i15.
-                </p>
-            </div>
-            <div class="col-lg-4 text-lg-end">
-                <a href="../contact.html" class="btn btn-info text-white rounded-pill px-4 py-3 fw-semibold shadow-sm" style="background-color: #00b4d8; border: none;">
-                    <i class="fa fa-phone-alt me-2"></i>Order Consumables
-                </a>
-            </div>
-        </div>
+<div id="tab-content-blood-sampler" class="container-fluid py-5 bg-white" style="display: none; min-height: 380px;">
+    <div class="container py-5">
+        <!-- Area kosong untuk konten Blood Sampler nanti -->
     </div>
 </div>
 
@@ -562,6 +549,44 @@
         }
     </script>
     <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+    <script>
+    function switchPoctTab(tabName) {
+        const gasContent = document.getElementById('tab-content-blood-gas');
+        const samplerContent = document.getElementById('tab-content-blood-sampler');
+        const gasBtn = document.getElementById('tab-btn-blood-gas');
+        const samplerBtn = document.getElementById('tab-btn-blood-sampler');
+
+        if (tabName === 'blood-gas') {
+            gasContent.style.display = 'block';
+            samplerContent.style.display = 'none';
+
+            gasBtn.classList.remove('text-secondary', 'fw-semibold');
+            gasBtn.classList.add('fw-bold');
+            gasBtn.style.color = '#00b4d8';
+            gasBtn.style.borderBottom = '2px solid #00b4d8';
+
+            samplerBtn.classList.remove('fw-bold');
+            samplerBtn.classList.add('text-secondary', 'fw-semibold');
+            samplerBtn.style.color = '';
+            samplerBtn.style.borderBottom = '2px solid transparent';
+        } else if (tabName === 'blood-sampler') {
+            gasContent.style.display = 'none';
+            samplerContent.style.display = 'block';
+
+            samplerBtn.classList.remove('text-secondary', 'fw-semibold');
+            samplerBtn.classList.add('fw-bold');
+            samplerBtn.style.color = '#00b4d8';
+            samplerBtn.style.borderBottom = '2px solid #00b4d8';
+
+            gasBtn.classList.remove('fw-bold');
+            gasBtn.classList.add('text-secondary', 'fw-semibold');
+            gasBtn.style.color = '';
+            gasBtn.style.borderBottom = '2px solid transparent';
+        }
+    }
+</script>
+</body>
 </body>
 
 </html>
