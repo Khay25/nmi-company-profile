@@ -120,15 +120,20 @@
         </div>
     </div>
     
-    <!-- Sub-Category Anchor Tabs (Presisi Gambar IVD) -->
-    <div class="text-center mt-4">
-        <a href="#5-part" class="text-warning fw-bold text-decoration-none fs-5 me-3 pb-1 border-bottom border-warning border-2">5-Part Hematology</a>
-        <span class="text-muted">•</span>
-        <a href="#3-part" class="text-muted fw-semibold text-decoration-none fs-5 mx-3">3-Part Hematology</a>
-        <span class="text-muted">•</span>
-        <a href="#reagents" class="text-muted fw-semibold text-decoration-none fs-5 ms-3">Reagents</a>
-    </div>
-</div>
+    <!-- Tab Navigation (5-Part Hematology • 3-Part Hematology • Reagents) -->
+        <div class="d-flex flex-wrap justify-content-center align-items-center gap-3 mb-5">
+            <a href="javascript:void(0);" id="tab-btn-5part" class="ivd-tab-btn active" onclick="switchIvdTab('5part')">
+                5-Part Hematology
+            </a>
+            <span class="text-muted">&bull;</span>
+            <a href="javascript:void(0);" id="tab-btn-3part" class="ivd-tab-btn" onclick="switchIvdTab('3part')">
+                3-Part Hematology
+            </a>
+            <span class="text-muted">&bull;</span>
+            <a href="javascript:void(0);" id="tab-btn-reagents" class="ivd-tab-btn" onclick="switchIvdTab('reagents')">
+                Reagents
+            </a>
+        </div>
 
     <!-- ==========================================
      IVD SUB-CATEGORY TABS & ZIG-ZAG SHOWCASE
@@ -170,20 +175,6 @@
 <div class="container-fluid py-5 bg-white">
     <div class="container">
 
-        <!-- Tab Navigation (5-Part Hematology • 3-Part Hematology • Reagents) -->
-        <div class="d-flex flex-wrap justify-content-center align-items-center gap-3 mb-5">
-            <a href="javascript:void(0);" id="tab-btn-5part" class="ivd-tab-btn active" onclick="switchIvdTab('5part')">
-                5-Part Hematology
-            </a>
-            <span class="text-muted">&bull;</span>
-            <a href="javascript:void(0);" id="tab-btn-3part" class="ivd-tab-btn" onclick="switchIvdTab('3part')">
-                3-Part Hematology
-            </a>
-            <span class="text-muted">&bull;</span>
-            <a href="javascript:void(0);" id="tab-btn-reagents" class="ivd-tab-btn" onclick="switchIvdTab('reagents')">
-                Reagents
-            </a>
-        </div>
 
         <!-- ==========================================
              TAB 1: 5-PART HEMATOLOGY (H95S/H90S&H99S, H60S)
