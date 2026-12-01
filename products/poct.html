@@ -557,6 +557,8 @@
         const gasBtn = document.getElementById('tab-btn-blood-gas');
         const samplerBtn = document.getElementById('tab-btn-blood-sampler');
 
+        if (!gasContent || !samplerContent || !gasBtn || !samplerBtn) return;   
+
         if (tabName === 'blood-gas') {
             gasContent.style.display = 'block';
             samplerContent.style.display = 'none';
@@ -586,7 +588,6 @@
         }
     }
 </script>
-</body>
 </body>
 
 </html>
