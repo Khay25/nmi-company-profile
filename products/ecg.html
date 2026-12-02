@@ -104,54 +104,734 @@
 
 <!-- Product Hero Banner Start -->
 <div class="container-fluid py-4 px-3 px-md-5">
-    <div class="card border-0 text-white overflow-hidden" style="border-radius: 2rem; background: linear-gradient(135deg, #f1c40f 0%, #d35400 100%); min-height: 480px;">
+    <div class="card border-0 text-white overflow-hidden" style="border-radius: 2rem; background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%); min-height: 480px;">
         <div class="row g-0 align-items-center h-100 position-relative">
             <div class="col-lg-7 p-4 p-md-5 z-index-2">
-                <h1 class="display-3 text-white fw-bold mb-3 animated slideInDown">Diagnostic ECG</h1>
+                <h1 class="display-3 text-white fw-bold mb-3 animated slideInDown">Electrocardiograph</h1>
                 <h3 class="text-white-50 text-uppercase fw-normal mb-4" style="letter-spacing: 2px;">
-                    CHINA'S NO. 1 ECG SUPPLIER SINCE 2006
+                    COMPLETE CARDIAC DIAGNOSTIC PORTFOLIO
                 </h3>
                 <p class="fs-5 text-white mb-0" style="max-width: 600px; opacity: 0.9;">
                     Unparalleled complete portfolio, spanning resting, stress, Holter, remote diagnosis, and AI-driven innovations.
                 </p>
             </div>
             <div class="col-lg-5 h-100 position-relative d-none d-lg-block">
-                <img src="../img/ECG-SE-12Series-Product-Putih.jpg" alt="ECG Banner" class="w-100 h-100 position-absolute end-0 top-0" style="object-fit: cover; opacity: 0.85; mask-image: linear-gradient(to left, rgba(0,0,0,1) 60%, rgba(0,0,0,0) 100%); -webkit-mask-image: linear-gradient(to left, rgba(0,0,0,1) 60%, rgba(0,0,0,0) 100%);">
+                <img src="../img/ECG-SE-12Series-Product-Putih.jpg" alt="EDAN Electrocardiograph Banner" class="w-100 h-100 position-absolute end-0 top-0" style="object-fit: cover; opacity: 0.85; mask-image: linear-gradient(to left, rgba(0,0,0,1) 60%, rgba(0,0,0,0) 100%); -webkit-mask-image: linear-gradient(to left, rgba(0,0,0,1) 60%, rgba(0,0,0,0) 100%);">
             </div>
         </div>
     </div>
-    
-    <!-- Sub-Category Anchor Tabs (Presisi Gambar ECG) -->
-    <div class="text-center mt-4">
-        <a href="#resting-ecg" class="text-warning fw-bold text-decoration-none fs-5 me-3 pb-1 border-bottom border-warning border-2">Resting ECG</a>
-        <span class="text-muted">•</span>
-        <a href="#stress-test" class="text-muted fw-semibold text-decoration-none fs-5 mx-3">Stress Test</a>
-        <span class="text-muted">•</span>
-        <a href="#holter" class="text-muted fw-semibold text-decoration-none fs-5 mx-3">Holter</a>
-        <span class="text-muted">•</span>
-        <a href="#wireless" class="text-muted fw-semibold text-decoration-none fs-5 mx-3">Wireless Solution</a>
-        <span class="text-muted">•</span>
-        <a href="#workstation" class="text-muted fw-semibold text-decoration-none fs-5 ms-3">ECG Workstation</a>
+</div>
+<!-- Product Hero Banner End -->
+
+<!-- ==========================================
+     ECG SUB-CATEGORY TABS & ZIG-ZAG SHOWCASE
+     ========================================== -->
+<style>
+    .ecg-tab-btn {
+        color: #9ca3af;
+        font-family: Georgia, serif;
+        font-size: 1.05rem;
+        padding-bottom: 6px;
+        border-bottom: 2px solid transparent;
+        transition: all 0.25s ease;
+        cursor: pointer;
+        text-decoration: none;
+    }
+    .ecg-tab-btn:hover {
+        color: #f59e0b;
+    }
+    .ecg-tab-btn.active {
+        color: #f59e0b;
+        font-weight: 600;
+        border-bottom: 2px solid #f59e0b;
+    }
+    @keyframes ecgFadeUp {
+        from {
+            opacity: 0;
+            transform: translateY(18px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    .ecg-tab-panel {
+        animation: ecgFadeUp 0.4s ease forwards;
+    }
+</style>
+
+<div class="container-fluid py-5 bg-white">
+    <div class="container">
+
+        <!-- Tab Navigation (5 Categories) -->
+        <div class="d-flex flex-wrap justify-content-center align-items-center gap-3 mb-5">
+            <a href="javascript:void(0);" id="tab-btn-resting" class="ecg-tab-btn active" onclick="switchEcgTab('resting')">
+                Resting ECG
+            </a>
+            <span class="text-muted">&bull;</span>
+            <a href="javascript:void(0);" id="tab-btn-stress" class="ecg-tab-btn" onclick="switchEcgTab('stress')">
+                Stress Test
+            </a>
+            <span class="text-muted">&bull;</span>
+            <a href="javascript:void(0);" id="tab-btn-holter" class="ecg-tab-btn" onclick="switchEcgTab('holter')">
+                Holter
+            </a>
+            <span class="text-muted">&bull;</span>
+            <a href="javascript:void(0);" id="tab-btn-wireless" class="ecg-tab-btn" onclick="switchEcgTab('wireless')">
+                Wireless Solution
+            </a>
+            <span class="text-muted">&bull;</span>
+            <a href="javascript:void(0);" id="tab-btn-workstation" class="ecg-tab-btn" onclick="switchEcgTab('workstation')">
+                ECG Workstation
+            </a>
+        </div>
+
+        <!-- ==========================================
+             TAB 1: RESTING ECG (8 Models)
+             ========================================== -->
+        <div id="tab-content-resting" class="ecg-tab-panel">
+
+            <!-- 1. SE-1202 PRO -->
+            <div class="row g-5 align-items-center mb-5 pb-5 border-bottom">
+                <div class="col-lg-5">
+                    <div class="rounded-4 p-4 d-flex align-items-center justify-content-center shadow-sm border bg-white" style="height: 320px;">
+                        <img src="../img/ECG-SE-1202 PRO-product.jpg" class="img-fluid" style="max-height: 260px; object-fit: contain;" alt="EDAN SE-1202 PRO 12-Channel ECG">
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <span class="badge rounded-pill px-3 py-2 mb-2 text-uppercase fw-bold" style="background-color: #fef3c7; color: #d97706; letter-spacing: 1px;">
+                        Flagship 12-Channel ECG
+                    </span>
+                    <h2 class="fw-bold text-dark mb-3" style="font-family: Georgia, serif;">
+                        SE-1202 PRO 12-Channel Electrocardiograph
+                    </h2>
+                    <p class="text-muted mb-4" style="line-height: 1.7;">
+                        Elektrokardiograf 12-channel kelas flagship dengan layar sentuh lebar penuh dan keyboard kaca anti-air yang mudah dibersihkan, dilengkapi algoritma interpretasi otomatis Glasgow untuk akurasi diagnostik tinggi.
+                    </p>
+                    <div class="row g-2 mb-4 small">
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>10.1-inch Full Color Touchscreen + Glass Keypad</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>Glasgow ECG Interpretation Algorithm</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>24-Bit High-Precision Signal Sampling</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>Bidirectional Wi-Fi &amp; LAN EMR/HIS Link</div>
+                    </div>
+                    <button type="button" class="btn text-white rounded-pill px-4 py-2 fw-semibold" data-bs-toggle="modal" data-bs-target="#modal-se1202" style="background-color: #f59e0b; border: none;">
+                        <i class="fa fa-list-ul me-2"></i>View Specifications
+                    </button>
+                </div>
+            </div>
+
+            <!-- 2. SE-1201 PRO / 1200 PRO -->
+            <div class="row g-5 align-items-center mb-5 pb-5 border-bottom flex-lg-row-reverse">
+                <div class="col-lg-5">
+                    <div class="rounded-4 p-4 d-flex align-items-center justify-content-center shadow-sm border bg-white" style="height: 320px;">
+                        <img src="../img/ECG-SE-1201 PRO-1200 PRO-product.jpg" class="img-fluid" style="max-height: 260px; object-fit: contain;" alt="EDAN SE-1201 PRO / 1200 PRO ECG">
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <span class="badge rounded-pill px-3 py-2 mb-2 text-uppercase fw-bold" style="background-color: #fef3c7; color: #d97706; letter-spacing: 1px;">
+                        Professional 12-Channel ECG
+                    </span>
+                    <h2 class="fw-bold text-dark mb-3" style="font-family: Georgia, serif;">
+                        SE-1201 PRO / 1200 PRO Electrocardiograph
+                    </h2>
+                    <p class="text-muted mb-4" style="line-height: 1.7;">
+                        Sistem EKG 12-channel serbaguna dengan antarmuka klinis modern, pendeteksian pacemaker canggih, dan fitur tinjauan gelombang panjang untuk mendeteksi aritmia secara cepat.
+                    </p>
+                    <div class="row g-2 mb-4 small">
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>Simultaneous 12-Lead Acquisition &amp; Print</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>Lead Reversal Warning &amp; Quality Check</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>Built-in High-Resolution A4 Thermal Printer</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>PDF / XML / DICOM / HL7 Export Support</div>
+                    </div>
+                    <button type="button" class="btn text-white rounded-pill px-4 py-2 fw-semibold" data-bs-toggle="modal" data-bs-target="#modal-se1201" style="background-color: #f59e0b; border: none;">
+                        <i class="fa fa-list-ul me-2"></i>View Specifications
+                    </button>
+                </div>
+            </div>
+
+            <!-- 3. SE-1200 EXPRESS -->
+            <div class="row g-5 align-items-center mb-5 pb-5 border-bottom">
+                <div class="col-lg-5">
+                    <div class="rounded-4 p-4 d-flex align-items-center justify-content-center shadow-sm border bg-white" style="height: 320px;">
+                        <img src="../img/ECG-SE-12Series-Product-Putih.jpg" class="img-fluid" style="max-height: 260px; object-fit: contain;" alt="EDAN SE-1200 EXPRESS ECG">
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <span class="badge rounded-pill px-3 py-2 mb-2 text-uppercase fw-bold" style="background-color: #fef3c7; color: #d97706; letter-spacing: 1px;">
+                        High-Efficiency 12-Lead ECG
+                    </span>
+                    <h2 class="fw-bold text-dark mb-3" style="font-family: Georgia, serif;">
+                        SE-1200 EXPRESS Electrocardiograph
+                    </h2>
+                    <p class="text-muted mb-4" style="line-height: 1.7;">
+                        Dirancang untuk alur kerja cepat di rumah sakit dan poli jantung dengan pengoperasian satu sentuhan, keyboard alfanumerik lengkap, serta penyimpanan ribuan rekaman pasien.
+                    </p>
+                    <div class="row g-2 mb-4 small">
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>One-Touch Auto Measurement &amp; Diagnosis</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>Full Alphanumeric Keyboard + Shortcut Keys</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>300-Second Rhythm Analysis &amp; Freezing</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>External USB Printer &amp; Barcode Scanner Ready</div>
+                    </div>
+                    <button type="button" class="btn text-white rounded-pill px-4 py-2 fw-semibold" data-bs-toggle="modal" data-bs-target="#modal-se1200" style="background-color: #f59e0b; border: none;">
+                        <i class="fa fa-list-ul me-2"></i>View Specifications
+                    </button>
+                </div>
+            </div>
+
+            <!-- 4. iSE 1810 -->
+            <div class="row g-5 align-items-center mb-5 pb-5 border-bottom flex-lg-row-reverse">
+                <div class="col-lg-5">
+                    <div class="rounded-4 p-4 d-flex align-items-center justify-content-center shadow-sm border bg-white" style="height: 320px;">
+                        <img src="../img/ECG-iSE 1810-product.jpg" class="img-fluid" style="max-height: 260px; object-fit: contain;" alt="EDAN iSE 1810 Tablet ECG">
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <span class="badge rounded-pill px-3 py-2 mb-2 text-uppercase fw-bold" style="background-color: #fef3c7; color: #d97706; letter-spacing: 1px;">
+                        Smart Tablet 12/18-Lead ECG
+                    </span>
+                    <h2 class="fw-bold text-dark mb-3" style="font-family: Georgia, serif;">
+                        iSE 1810 Intelligent Tablet ECG
+                    </h2>
+                    <p class="text-muted mb-4" style="line-height: 1.7;">
+                        EKG berbasis tablet ultra-tipis dengan layar sentuh kapasitif lebar, mendukung akuisisi 12-lead hingga 18-lead secara bersamaan untuk deteksi dini infark miokard dinding posterior dan ventrikel kanan.
+                    </p>
+                    <div class="row g-2 mb-4 small">
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>Ultra-Slim All-Touch Tablet Form Factor</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>12-Lead &amp; 18-Lead Synchronous ECG</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>Paperless Workflow with Direct Wi-Fi Print</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>Long-Life Built-in Battery for Mobile Rounds</div>
+                    </div>
+                    <button type="button" class="btn text-white rounded-pill px-4 py-2 fw-semibold" data-bs-toggle="modal" data-bs-target="#modal-ise1810" style="background-color: #f59e0b; border: none;">
+                        <i class="fa fa-list-ul me-2"></i>View Specifications
+                    </button>
+                </div>
+            </div>
+
+            <!-- 5. SE-601 -->
+            <div class="row g-5 align-items-center mb-5 pb-5 border-bottom">
+                <div class="col-lg-5">
+                    <div class="rounded-4 p-4 d-flex align-items-center justify-content-center shadow-sm border bg-white" style="height: 320px;">
+                        <img src="../img/ECG-SE-601-product.jpg" class="img-fluid" style="max-height: 260px; object-fit: contain;" alt="EDAN SE-601 6-Channel ECG">
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <span class="badge rounded-pill px-3 py-2 mb-2 text-uppercase fw-bold" style="background-color: #fef3c7; color: #d97706; letter-spacing: 1px;">
+                        6-Channel Electrocardiograph
+                    </span>
+                    <h2 class="fw-bold text-dark mb-3" style="font-family: Georgia, serif;">
+                        SE-601 6-Channel Electrocardiograph
+                    </h2>
+                    <p class="text-muted mb-4" style="line-height: 1.7;">
+                        Mesin EKG 6-channel dengan akuisisi 12-lead simultan yang ringkas dan ergonomis, memberikan keseimbangan ideal antara keterbacaan cetak lebar dan mobilitas antar bangsal.
+                    </p>
+                    <div class="row g-2 mb-4 small">
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>12-Lead Acquisition with 6-Channel Printing</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>Foldable High-Resolution Color Screen</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>SEMIP Automatic Measurement &amp; Diagnosis</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>Built-in Rechargeable Li-ion Battery</div>
+                    </div>
+                    <button type="button" class="btn text-white rounded-pill px-4 py-2 fw-semibold" data-bs-toggle="modal" data-bs-target="#modal-se601" style="background-color: #f59e0b; border: none;">
+                        <i class="fa fa-list-ul me-2"></i>View Specifications
+                    </button>
+                </div>
+            </div>
+
+            <!-- 6. SE-310 -->
+            <div class="row g-5 align-items-center mb-5 pb-5 border-bottom flex-lg-row-reverse">
+                <div class="col-lg-5">
+                    <div class="rounded-4 p-4 d-flex align-items-center justify-content-center shadow-sm border bg-white" style="height: 320px;">
+                        <img src="../img/ECG-SE-310-product.jpg" class="img-fluid" style="max-height: 260px; object-fit: contain;" alt="EDAN SE-310 3-Channel ECG">
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <span class="badge rounded-pill px-3 py-2 mb-2 text-uppercase fw-bold" style="background-color: #fef3c7; color: #d97706; letter-spacing: 1px;">
+                        Modern 3-Channel ECG
+                    </span>
+                    <h2 class="fw-bold text-dark mb-3" style="font-family: Georgia, serif;">
+                        SE-310 3-Channel Electrocardiograph
+                    </h2>
+                    <p class="text-muted mb-4" style="line-height: 1.7;">
+                        Elektrokardiograf 3-channel generasi terbaru dengan layar warna jelas dan filter digital canggih untuk menghasilkan rekaman gelombang EKG bersih di klinik maupun puskesmas.
+                    </p>
+                    <div class="row g-2 mb-4 small">
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>12-Lead Simultaneous Acquisition</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>Comprehensive Digital Filters (AC/EMG/DFT)</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>Automatic Baseline Drift Suppression</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>USB Flash Disk &amp; PC Data Management</div>
+                    </div>
+                    <button type="button" class="btn text-white rounded-pill px-4 py-2 fw-semibold" data-bs-toggle="modal" data-bs-target="#modal-se310" style="background-color: #f59e0b; border: none;">
+                        <i class="fa fa-list-ul me-2"></i>View Specifications
+                    </button>
+                </div>
+            </div>
+
+            <!-- 7. SE-301 -->
+            <div class="row g-5 align-items-center mb-5 pb-5 border-bottom">
+                <div class="col-lg-5">
+                    <div class="rounded-4 p-4 d-flex align-items-center justify-content-center shadow-sm border bg-white" style="height: 320px;">
+                        <img src="../img/ECG-SE-301 (Ultra-Compact 3-Channel ECG)-product.jpg" class="img-fluid" style="max-height: 260px; object-fit: contain;" alt="EDAN SE-301 Ultra-Compact 3-Channel ECG">
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <span class="badge rounded-pill px-3 py-2 mb-2 text-uppercase fw-bold" style="background-color: #fef3c7; color: #d97706; letter-spacing: 1px;">
+                        Ultra-Compact 3-Channel ECG
+                    </span>
+                    <h2 class="fw-bold text-dark mb-3" style="font-family: Georgia, serif;">
+                        SE-301 Ultra-Compact 3-Channel ECG
+                    </h2>
+                    <p class="text-muted mb-4" style="line-height: 1.7;">
+                        Desain ultra-ringkas dengan bobot hanya sekitar 1 kg dan layar sentuh multi-warna, ideal untuk dokter kunjungan, ruang gawat darurat, dan klinik mobile.
+                    </p>
+                    <div class="row g-2 mb-4 small">
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>Ultra-Light ~1.0 kg Pocket-Friendly Footprint</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>5-inch High-Resolution Color Touchscreen</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>Wi-Fi &amp; Bi-Directional Data Transmission</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>Built-in Thermal Printer + PDF Export</div>
+                    </div>
+                    <button type="button" class="btn text-white rounded-pill px-4 py-2 fw-semibold" data-bs-toggle="modal" data-bs-target="#modal-se301" style="background-color: #f59e0b; border: none;">
+                        <i class="fa fa-list-ul me-2"></i>View Specifications
+                    </button>
+                </div>
+            </div>
+
+            <!-- 8. SE-300 -->
+            <div class="row g-5 align-items-center flex-lg-row-reverse">
+                <div class="col-lg-5">
+                    <div class="rounded-4 p-4 d-flex align-items-center justify-content-center shadow-sm border bg-white" style="height: 320px;">
+                        <img src="../img/ECG-SE-300-product.jpg" class="img-fluid" style="max-height: 260px; object-fit: contain;" alt="EDAN SE-300 3-Channel ECG">
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <span class="badge rounded-pill px-3 py-2 mb-2 text-uppercase fw-bold" style="background-color: #fef3c7; color: #d97706; letter-spacing: 1px;">
+                        Classic 3-Channel ECG
+                    </span>
+                    <h2 class="fw-bold text-dark mb-3" style="font-family: Georgia, serif;">
+                        SE-300 3-Channel Electrocardiograph
+                    </h2>
+                    <p class="text-muted mb-4" style="line-height: 1.7;">
+                        Mesin EKG 3-channel tangguh dengan pengoperasian tombol cepat dan keandalan teruji untuk pemeriksaan rutin harian di praktik dokter, klinik, maupun fasilitas layanan primer.
+                    </p>
+                    <div class="row g-2 mb-4 small">
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>12-Lead Simultaneous Acquisition</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>One-Button Automatic Operation</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>High-Resolution Thermal Array Printer</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>AC / DC Power with Built-in Li-ion Battery</div>
+                    </div>
+                    <button type="button" class="btn text-white rounded-pill px-4 py-2 fw-semibold" data-bs-toggle="modal" data-bs-target="#modal-se300" style="background-color: #f59e0b; border: none;">
+                        <i class="fa fa-list-ul me-2"></i>View Specifications
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ==========================================
+             TAB 2: STRESS TEST (SE-1515 + DP12)
+             ========================================== -->
+        <div id="tab-content-stress" class="ecg-tab-panel" style="display: none;">
+
+            <!-- 1. SE-1515 + DP12 -->
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-5">
+                    <div class="rounded-4 p-4 d-flex align-items-center justify-content-center shadow-sm border bg-white" style="height: 320px;">
+                        <img src="../img/ECG-SE-1515 + DP12-product.jpg" class="img-fluid" style="max-height: 260px; object-fit: contain;" alt="EDAN SE-1515 + DP12 Stress Test ECG">
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <span class="badge rounded-pill px-3 py-2 mb-2 text-uppercase fw-bold" style="background-color: #fef3c7; color: #d97706; letter-spacing: 1px;">
+                        Cardiac Exercise Stress System
+                    </span>
+                    <h2 class="fw-bold text-dark mb-3" style="font-family: Georgia, serif;">
+                        SE-1515 + DP12 Stress Test ECG System
+                    </h2>
+                    <p class="text-muted mb-4" style="line-height: 1.7;">
+                        Sistem uji latih jantung (Treadmill Stress Test) terintegrasi dengan kotak akuisisi nirkabel DP12, meminimalkan artefak gerakan selama latihan fisik dan menyajikan analisis segmen ST real-time.
+                    </p>
+                    <div class="row g-2 mb-4 small">
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>Wireless DP12 12-Lead Acquisition Box</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>Standard Bruce, Modified Bruce &amp; Custom Protocols</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>Real-Time ST-Segment &amp; Arrhythmia Analysis</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>Integrated Medical Treadmill Control</div>
+                    </div>
+                    <button type="button" class="btn text-white rounded-pill px-4 py-2 fw-semibold" data-bs-toggle="modal" data-bs-target="#modal-se1515" style="background-color: #f59e0b; border: none;">
+                        <i class="fa fa-list-ul me-2"></i>View Specifications
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ==========================================
+             TAB 3: HOLTER (SE-2003/2012, SA-10 ABPM)
+             ========================================== -->
+        <div id="tab-content-holter" class="ecg-tab-panel" style="display: none;">
+
+            <!-- 1. SE-2003 / 2012 -->
+            <div class="row g-5 align-items-center mb-5 pb-5 border-bottom">
+                <div class="col-lg-5">
+                    <div class="rounded-4 p-4 d-flex align-items-center justify-content-center shadow-sm border bg-white" style="height: 320px;">
+                        <img src="../img/ECG-SE-2003-2012-product.jpg" class="img-fluid" style="max-height: 260px; object-fit: contain;" alt="EDAN SE-2003 / 2012 Holter ECG">
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <span class="badge rounded-pill px-3 py-2 mb-2 text-uppercase fw-bold" style="background-color: #fef3c7; color: #d97706; letter-spacing: 1px;">
+                        Ambulatory Holter ECG System
+                    </span>
+                    <h2 class="fw-bold text-dark mb-3" style="font-family: Georgia, serif;">
+                        SE-2003 / SE-2012 Digital Holter ECG
+                    </h2>
+                    <p class="text-muted mb-4" style="line-height: 1.7;">
+                        Perekam Holter ECG 3-channel / 12-channel ultra-ringan dengan kemampuan perekaman berkelanjutan hingga 7 hari hanya menggunakan satu baterai AAA, dilengkapi perangkat lunak analisis aritmia cepat.
+                    </p>
+                    <div class="row g-2 mb-4 small">
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>3-Channel (SE-2003) &amp; 12-Channel (SE-2012)</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>Up to 7 Days Continuous Recording (1x AAA)</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>IP27 Water &amp; Dust Resistant Recorder</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>HRV, QT, Atrial Fibrillation &amp; Pacemaker Analysis</div>
+                    </div>
+                    <button type="button" class="btn text-white rounded-pill px-4 py-2 fw-semibold" data-bs-toggle="modal" data-bs-target="#modal-holter" style="background-color: #f59e0b; border: none;">
+                        <i class="fa fa-list-ul me-2"></i>View Specifications
+                    </button>
+                </div>
+            </div>
+
+            <!-- 2. SA-10 ABPM -->
+            <div class="row g-5 align-items-center flex-lg-row-reverse">
+                <div class="col-lg-5">
+                    <div class="rounded-4 p-4 d-flex align-items-center justify-content-center shadow-sm border bg-white" style="height: 320px;">
+                        <img src="../img/ECG-SA-10-product.jpg" class="img-fluid" style="max-height: 260px; object-fit: contain;" alt="EDAN SA-10 ABPM">
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <span class="badge rounded-pill px-3 py-2 mb-2 text-uppercase fw-bold" style="background-color: #fef3c7; color: #d97706; letter-spacing: 1px;">
+                        Ambulatory Blood Pressure Monitor
+                    </span>
+                    <h2 class="fw-bold text-dark mb-3" style="font-family: Georgia, serif;">
+                        SA-10 Ambulatory Blood Pressure Monitor (ABPM)
+                    </h2>
+                    <p class="text-muted mb-4" style="line-height: 1.7;">
+                        Alat pemantau tekanan darah ambulatori 24 jam yang senyap dan ringan dengan teknologi toleransi gerakan untuk evaluasi hipertensi dan efektivitas terapi secara akurat.
+                    </p>
+                    <div class="row g-2 mb-4 small">
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>24/48-Hour Programmable Measurement Intervals</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>Motion-Tolerant Oscillometric Algorithm</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>Ultra-Quiet Pump for Undisturbed Sleep</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-warning me-2"></i>Comprehensive Morning Surge &amp; Dipper Analysis</div>
+                    </div>
+                    <button type="button" class="btn text-white rounded-pill px-4 py-2 fw-semibold" data-bs-toggle="modal" data-bs-target="#modal-sa10" style="background-color: #f59e0b; border: none;">
+                        <i class="fa fa-list-ul me-2"></i>View Specifications
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ==========================================
+             TAB 4: WIRELESS SOLUTION (Empty Placeholder)
+             ========================================== -->
+        <div id="tab-content-wireless" class="ecg-tab-panel" style="display: none; min-height: 360px;">
+            <!-- Kosong dulu sesuai permintaan -->
+        </div>
+
+        <!-- ==========================================
+             TAB 5: ECG WORKSTATION (Empty Placeholder)
+             ========================================== -->
+        <div id="tab-content-workstation" class="ecg-tab-panel" style="display: none; min-height: 360px;">
+            <!-- Kosong dulu sesuai permintaan -->
+        </div>
+
     </div>
 </div>
 
-    <!-- Product Detail Content Start -->
-    <div class="container-xxl py-5">
-        <div class="container">
-            <div class="row g-5 align-items-center">
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <img class="img-fluid rounded-4 shadow" src="../img/ECG-SE-12Series-Product-Putih.jpg" alt="ECG Product">
-                </div>
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.3s">
-                    <h5 class="text-primary fw-bold text-uppercase">Product Details</h5>
-                    <h1 class="mb-4">SE-12 Series 12-Channel Electrocardiograph</h1>
-                    <p class="mb-4">Perangkat EKG 12-lead digital canggih dengan perekaman gelombang rekam jantung presisi tinggi, analisis otomatis algoritma Glasgow, layar sentuh berwarna, serta dukungan pencetakan laporan cepat.</p>
-                    <a class="btn btn-primary rounded-pill py-3 px-5" href="../contact.html">Contact Sales</a>
-                </div>
+<!-- ==========================================
+     ECG SPECIFICATION MODALS (Close & Contact Sales Only)
+     ========================================== -->
+
+<!-- Modal SE-1202 PRO -->
+<div class="modal fade" id="modal-se1202" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4 shadow">
+            <div class="modal-header border-bottom px-4 py-3">
+                <h5 class="modal-title fw-bold text-dark">EDAN SE-1202 PRO — Technical Specifications</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4">
+                <table class="table table-bordered small mb-0">
+                    <tbody>
+                        <tr><th class="bg-light" style="width: 35%;">Leads &amp; Sampling</th><td>12/16-lead synchronous acquisition; 16,000 Hz sampling rate, 24-bit A/D</td></tr>
+                        <tr><th class="bg-light">Display &amp; Input</th><td>10.1-inch high-resolution touchscreen + waterproof glass alphanumeric keypad</td></tr>
+                        <tr><th class="bg-light">Algorithm</th><td>University of Glasgow ECG Interpretation Algorithm (Adult, Pediatric, Neonate)</td></tr>
+                        <tr><th class="bg-light">Connectivity</th><td>Wi-Fi, LAN, USB, Barcode/RFID reader, HL7/DICOM/PDF/XML</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="modal-footer border-top px-4 py-3">
+                <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+                <a href="../contact.html" class="btn text-white rounded-pill px-4" style="background-color: #f59e0b; border: none;">Contact Sales</a>
             </div>
         </div>
     </div>
-    <!-- Product Detail Content End -->
+</div>
+
+<!-- Modal SE-1201 PRO / 1200 PRO -->
+<div class="modal fade" id="modal-se1201" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4 shadow">
+            <div class="modal-header border-bottom px-4 py-3">
+                <h5 class="modal-title fw-bold text-dark">EDAN SE-1201 PRO / 1200 PRO — Technical Specifications</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4">
+                <table class="table table-bordered small mb-0">
+                    <tbody>
+                        <tr><th class="bg-light" style="width: 35%;">Channels</th><td>12-channel simultaneous recording on 210 mm / 216 mm A4 thermal paper</td></tr>
+                        <tr><th class="bg-light">Display</th><td>High-resolution color LCD with real-time 12-lead waveform preview</td></tr>
+                        <tr><th class="bg-light">Smart Functions</th><td>Lead-off &amp; reversal detection, weak signal alert, 300s rhythm review</td></tr>
+                        <tr><th class="bg-light">Storage</th><td>Internal memory for up to 1,000 ECG records + USB/SD expansion</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="modal-footer border-top px-4 py-3">
+                <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+                <a href="../contact.html" class="btn text-white rounded-pill px-4" style="background-color: #f59e0b; border: none;">Contact Sales</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal SE-1200 EXPRESS -->
+<div class="modal fade" id="modal-se1200" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4 shadow">
+            <div class="modal-header border-bottom px-4 py-3">
+                <h5 class="modal-title fw-bold text-dark">EDAN SE-1200 EXPRESS — Technical Specifications</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4">
+                <table class="table table-bordered small mb-0">
+                    <tbody>
+                        <tr><th class="bg-light" style="width: 35%;">Acquisition</th><td>12-lead simultaneous acquisition with built-in pacemaker detection</td></tr>
+                        <tr><th class="bg-light">Display</th><td>8-inch foldable color TFT touchscreen</td></tr>
+                        <tr><th class="bg-light">Printer</th><td>Built-in high-resolution A4 thermal printer + external USB laser printer support</td></tr>
+                        <tr><th class="bg-light">Data Formats</th><td>PDF, XML, SCP, FDA-XML, DICOM, HL7</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="modal-footer border-top px-4 py-3">
+                <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+                <a href="../contact.html" class="btn text-white rounded-pill px-4" style="background-color: #f59e0b; border: none;">Contact Sales</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal iSE 1810 -->
+<div class="modal fade" id="modal-ise1810" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4 shadow">
+            <div class="modal-header border-bottom px-4 py-3">
+                <h5 class="modal-title fw-bold text-dark">EDAN iSE 1810 — Technical Specifications</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4">
+                <table class="table table-bordered small mb-0">
+                    <tbody>
+                        <tr><th class="bg-light" style="width: 35%;">Form Factor</th><td>Ultra-thin all-touch tablet ECG with lightweight sampling box</td></tr>
+                        <tr><th class="bg-light">Lead Support</th><td>Standard 12-lead + 15/16/18-lead synchronous ECG acquisition</td></tr>
+                        <tr><th class="bg-light">Workflow</th><td>100% paperless digital workflow, Wi-Fi direct printing &amp; EMR upload</td></tr>
+                        <tr><th class="bg-light">Battery</th><td>Built-in rechargeable Li-ion battery for full-shift bedside rounds</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="modal-footer border-top px-4 py-3">
+                <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+                <a href="../contact.html" class="btn text-white rounded-pill px-4" style="background-color: #f59e0b; border: none;">Contact Sales</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal SE-601 -->
+<div class="modal fade" id="modal-se601" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4 shadow">
+            <div class="modal-header border-bottom px-4 py-3">
+                <h5 class="modal-title fw-bold text-dark">EDAN SE-601 — Technical Specifications</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4">
+                <table class="table table-bordered small mb-0">
+                    <tbody>
+                        <tr><th class="bg-light" style="width: 35%;">Channels</th><td>12-lead acquisition; 6-channel thermal printing (110 mm paper)</td></tr>
+                        <tr><th class="bg-light">Analysis</th><td>SEMIP automatic ECG measurement and diagnostic interpretation</td></tr>
+                        <tr><th class="bg-light">Memory</th><td>Built-in memory for 500 ECGs, expandable via USB flash disk</td></tr>
+                        <tr><th class="bg-light">Power</th><td>AC/DC power supply with built-in rechargeable Li-ion battery</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="modal-footer border-top px-4 py-3">
+                <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+                <a href="../contact.html" class="btn text-white rounded-pill px-4" style="background-color: #f59e0b; border: none;">Contact Sales</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal SE-310 -->
+<div class="modal fade" id="modal-se310" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4 shadow">
+            <div class="modal-header border-bottom px-4 py-3">
+                <h5 class="modal-title fw-bold text-dark">EDAN SE-310 — Technical Specifications</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4">
+                <table class="table table-bordered small mb-0">
+                    <tbody>
+                        <tr><th class="bg-light" style="width: 35%;">Channels</th><td>12-lead simultaneous acquisition; 3-channel printing (80 mm paper)</td></tr>
+                        <tr><th class="bg-light">Signal Quality</th><td>24-bit A/D converter, CMRR &gt; 115 dB, full digital filtering</td></tr>
+                        <tr><th class="bg-light">Display</th><td>High-resolution color LCD showing 3/6/12-lead waveforms</td></tr>
+                        <tr><th class="bg-light">Export</th><td>Direct PDF export to USB drive + Smart ECG Viewer PC software</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="modal-footer border-top px-4 py-3">
+                <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+                <a href="../contact.html" class="btn text-white rounded-pill px-4" style="background-color: #f59e0b; border: none;">Contact Sales</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal SE-301 -->
+<div class="modal fade" id="modal-se301" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4 shadow">
+            <div class="modal-header border-bottom px-4 py-3">
+                <h5 class="modal-title fw-bold text-dark">EDAN SE-301 — Technical Specifications</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4">
+                <table class="table table-bordered small mb-0">
+                    <tbody>
+                        <tr><th class="bg-light" style="width: 35%;">Weight &amp; Size</th><td>Ultra-compact ~1.0 kg body with 5-inch color touchscreen</td></tr>
+                        <tr><th class="bg-light">Channels</th><td>12-lead simultaneous acquisition; 3-channel thermal recorder</td></tr>
+                        <tr><th class="bg-light">Connectivity</th><td>Built-in Wi-Fi, USB, Micro-SD, bidirectional EMR/HIS integration</td></tr>
+                        <tr><th class="bg-light">Diagnosis</th><td>Glasgow / SEMIP automated interpretation algorithms</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="modal-footer border-top px-4 py-3">
+                <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+                <a href="../contact.html" class="btn text-white rounded-pill px-4" style="background-color: #f59e0b; border: none;">Contact Sales</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal SE-300 -->
+<div class="modal fade" id="modal-se300" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4 shadow">
+            <div class="modal-header border-bottom px-4 py-3">
+                <h5 class="modal-title fw-bold text-dark">EDAN SE-300 — Technical Specifications</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4">
+                <table class="table table-bordered small mb-0">
+                    <tbody>
+                        <tr><th class="bg-light" style="width: 35%;">Channels</th><td>12-lead simultaneous acquisition; 3-channel printing (80 mm roll/Z-fold)</td></tr>
+                        <tr><th class="bg-light">Operation</th><td>One-touch automatic mode &amp; manual rhythm print mode</td></tr>
+                        <tr><th class="bg-light">Protection</th><td>Defibrillation protection &amp; pacemaker pulse detection</td></tr>
+                        <tr><th class="bg-light">Power</th><td>Built-in rechargeable Li-ion battery supporting &gt; 3 hours continuous use</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="modal-footer border-top px-4 py-3">
+                <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+                <a href="../contact.html" class="btn text-white rounded-pill px-4" style="background-color: #f59e0b; border: none;">Contact Sales</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal SE-1515 + DP12 -->
+<div class="modal fade" id="modal-se1515" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4 shadow">
+            <div class="modal-header border-bottom px-4 py-3">
+                <h5 class="modal-title fw-bold text-dark">EDAN SE-1515 + DP12 — Technical Specifications</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4">
+                <table class="table table-bordered small mb-0">
+                    <tbody>
+                        <tr><th class="bg-light" style="width: 35%;">Sampling Unit</th><td>DP12 wireless 12-lead ECG acquisition box with anti-motion filtering</td></tr>
+                        <tr><th class="bg-light">Exercise Protocols</th><td>Bruce, Modified Bruce, Naughton, Balke, Ellestad, plus custom user protocols</td></tr>
+                        <tr><th class="bg-light">Clinical Analysis</th><td>Real-time ST elevation/depression, ST/HR slope, J-point adjustment, full disclosure</td></tr>
+                        <tr><th class="bg-light">Equipment Control</th><td>Automatic speed &amp; grade control for EDAN medical treadmills &amp; ergometers</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="modal-footer border-top px-4 py-3">
+                <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+                <a href="../contact.html" class="btn text-white rounded-pill px-4" style="background-color: #f59e0b; border: none;">Contact Sales</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Holter SE-2003 / 2012 -->
+<div class="modal fade" id="modal-holter" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4 shadow">
+            <div class="modal-header border-bottom px-4 py-3">
+                <h5 class="modal-title fw-bold text-dark">EDAN SE-2003 / SE-2012 Holter — Technical Specifications</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4">
+                <table class="table table-bordered small mb-0">
+                    <tbody>
+                        <tr><th class="bg-light" style="width: 35%;">Recording Channels</th><td>3-channel (SE-2003) / 12-channel (SE-2012) digital Holter recorder</td></tr>
+                        <tr><th class="bg-light">Recording Duration</th><td>24h, 48h, 72h, up to 7 days continuous recording on 1x AAA battery</td></tr>
+                        <tr><th class="bg-light">Recorder Protection</th><td>IP27 waterproof &amp; dustproof compact housing (~50 g)</td></tr>
+                        <tr><th class="bg-light">Software Analysis</th><td>Template arrhythmia editing, AFib/Flutter, HRV, HRT, QT, and ST analysis</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="modal-footer border-top px-4 py-3">
+                <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+                <a href="../contact.html" class="btn text-white rounded-pill px-4" style="background-color: #f59e0b; border: none;">Contact Sales</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal SA-10 ABPM -->
+<div class="modal fade" id="modal-sa10" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4 shadow">
+            <div class="modal-header border-bottom px-4 py-3">
+                <h5 class="modal-title fw-bold text-dark">EDAN SA-10 ABPM — Technical Specifications</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4">
+                <table class="table table-bordered small mb-0">
+                    <tbody>
+                        <tr><th class="bg-light" style="width: 35%;">Measurement Method</th><td>Oscillometric with dual-valve safety deflation &amp; motion tolerance</td></tr>
+                        <tr><th class="bg-light">Parameters</th><td>SYS, DIA, MAP, Pulse Rate, Pulse Pressure, Morning Surge, Dipper Status</td></tr>
+                        <tr><th class="bg-light">Storage Capacity</th><td>Up to 600 blood pressure readings across 24/48-hour sessions</td></tr>
+                        <tr><th class="bg-light">Power &amp; Weight</th><td>2x AA batteries; lightweight ~135 g silent recorder</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="modal-footer border-top px-4 py-3">
+                <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+                <a href="../contact.html" class="btn text-white rounded-pill px-4" style="background-color: #f59e0b; border: none;">Contact Sales</a>
+            </div>
+        </div>
+    </div>
+</div>
 
     <!-- Footer Start (PT NMI Style) -->
     <div class="container-fluid footer py-5 wow fadeIn" data-wow-delay="0.2s" style="background: #111111; color: #a0a0a0;">
@@ -290,6 +970,30 @@
         }
     </script>
     <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+    <script>
+        function switchEcgTab(tabName) {
+            const tabs = ['resting', 'stress', 'holter', 'wireless', 'workstation'];
+            tabs.forEach(function(name) {
+                const panel = document.getElementById('tab-content-' + name);
+                const btn = document.getElementById('tab-btn-' + name);
+                if (!panel || !btn) return;
+
+                if (name === tabName) {
+                    panel.style.display = 'block';
+                    panel.classList.remove('ecg-tab-panel');
+                    void panel.offsetWidth;
+                    panel.classList.add('ecg-tab-panel');
+                    btn.classList.add('active');
+                } else {
+                    panel.style.display = 'none';
+                    btn.classList.remove('active');
+                }
+            });
+        }
+    </script>
+</body>
+</html>
 </body>
 
 </html>
