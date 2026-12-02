@@ -104,7 +104,7 @@
 
 <!-- Product Hero Banner Start -->
 <div class="container-fluid py-4 px-3 px-md-5">
-    <div class="card border-0 text-white overflow-hidden" style="border-radius: 2rem; background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%); min-height: 480px;">
+    <div class="card border-0 text-white overflow-hidden" style="border-radius: 2rem; background: linear-gradient(135deg, #27ae60 0%, #1e8449 100%); min-height: 480px;">
         <div class="row g-0 align-items-center h-100 position-relative">
             <div class="col-lg-7 p-4 p-md-5 z-index-2">
                 <h1 class="display-3 text-white fw-bold mb-3 animated slideInDown">Patient Monitoring</h1>
@@ -116,40 +116,656 @@
                 </p>
             </div>
             <div class="col-lg-5 h-100 position-relative d-none d-lg-block">
-                <img src="../img/MonitorPatient-iM20-Putih.jpg" alt="Patient Monitoring Banner" class="w-100 h-100 position-absolute end-0 top-0" style="object-fit: cover; opacity: 0.85; mask-image: linear-gradient(to left, rgba(0,0,0,1) 60%, rgba(0,0,0,0) 100%); -webkit-mask-image: linear-gradient(to left, rgba(0,0,0,1) 60%, rgba(0,0,0,0) 100%);">
+                <img src="../img/MonitorPatient-iM20-Putih.jpg" alt="EDAN Patient Monitoring Banner" class="w-100 h-100 position-absolute end-0 top-0" style="object-fit: cover; opacity: 0.85; mask-image: linear-gradient(to left, rgba(0,0,0,1) 60%, rgba(0,0,0,0) 100%); -webkit-mask-image: linear-gradient(to left, rgba(0,0,0,1) 60%, rgba(0,0,0,0) 100%);">
             </div>
         </div>
     </div>
-    
-    <!-- Sub-Category Anchor Tabs (Presisi Gambar Patient Monitoring) -->
-    <div class="text-center mt-4">
-        <a href="#modular" class="text-success fw-bold text-decoration-none fs-5 me-3 pb-1 border-bottom border-success border-2">Modular Patient Monitor</a>
-        <span class="text-muted">•</span>
-        <a href="#compact" class="text-muted fw-semibold text-decoration-none fs-5 mx-3">Compact Patient Monitor</a>
-        <span class="text-muted">•</span>
-        <a href="#vital-signs" class="text-muted fw-semibold text-decoration-none fs-5 mx-3">Vital Signs</a>
-        <span class="text-muted">•</span>
-        <a href="#telemetry" class="text-muted fw-semibold text-decoration-none fs-5 ms-3">Telemetry & IT</a>
+</div>
+<!-- Product Hero Banner End -->
+
+<!-- ==========================================
+     PATIENT MONITORING SUB-CATEGORY TABS & ZIG-ZAG SHOWCASE
+     ========================================== -->
+<style>
+    .mon-tab-btn {
+        color: #9ca3af;
+        font-family: Georgia, serif;
+        font-size: 1.05rem;
+        padding-bottom: 6px;
+        border-bottom: 2px solid transparent;
+        transition: all 0.25s ease;
+        cursor: pointer;
+        text-decoration: none;
+    }
+    .mon-tab-btn:hover {
+        color: #27ae60;
+    }
+    .mon-tab-btn.active {
+        color: #27ae60;
+        font-weight: 600;
+        border-bottom: 2px solid #27ae60;
+    }
+    @keyframes monFadeUp {
+        from {
+            opacity: 0;
+            transform: translateY(18px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    .mon-tab-panel {
+        animation: monFadeUp 0.4s ease forwards;
+    }
+</style>
+
+<div class="container-fluid py-5 bg-white">
+    <div class="container">
+
+        <!-- Tab Navigation (4 Categories) -->
+        <div class="d-flex flex-wrap justify-content-center align-items-center gap-3 mb-5">
+            <a href="javascript:void(0);" id="tab-btn-modular" class="mon-tab-btn active" onclick="switchMonTab('modular')">
+                Modular Patient Monitor
+            </a>
+            <span class="text-muted">&bull;</span>
+            <a href="javascript:void(0);" id="tab-btn-compact" class="mon-tab-btn" onclick="switchMonTab('compact')">
+                Compact Patient Monitor
+            </a>
+            <span class="text-muted">&bull;</span>
+            <a href="javascript:void(0);" id="tab-btn-vitals" class="mon-tab-btn" onclick="switchMonTab('vitals')">
+                Vital Signs
+            </a>
+            <span class="text-muted">&bull;</span>
+            <a href="javascript:void(0);" id="tab-btn-telemetry" class="mon-tab-btn" onclick="switchMonTab('telemetry')">
+                Telemetry &amp; IT
+            </a>
+        </div>
+
+        <!-- ==========================================
+             TAB 1: MODULAR PATIENT MONITOR (iM20, V6)
+             ========================================== -->
+        <div id="tab-content-modular" class="mon-tab-panel">
+
+            <!-- 1. iM20 -->
+            <div class="row g-5 align-items-center mb-5 pb-5 border-bottom">
+                <div class="col-lg-5">
+                    <div class="rounded-4 p-4 d-flex align-items-center justify-content-center shadow-sm border bg-white" style="height: 320px;">
+                        <img src="../img/MonitorPatient-iM20-Putih.jpg" class="img-fluid" style="max-height: 260px; object-fit: contain;" alt="EDAN iM20 Modular Patient Monitor">
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <span class="badge rounded-pill px-3 py-2 mb-2 text-uppercase fw-bold" style="background-color: #e8f8f0; color: #1e8449; letter-spacing: 1px;">
+                        Transport &amp; Modular Monitor
+                    </span>
+                    <h2 class="fw-bold text-dark mb-3" style="font-family: Georgia, serif;">
+                        iM20 Modular Patient Monitor
+                    </h2>
+                    <p class="text-muted mb-4" style="line-height: 1.7;">
+                        Monitor pasien modular ultra-ringkas yang berfungsi ganda sebagai modul parameter plug-and-play maupun monitor transport mandiri dengan layar sentuh beresolusi tinggi untuk ICU, NICU, dan transfer antar ruang.
+                    </p>
+                    <div class="row g-2 mb-4 small">
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>5-inch High-Resolution Color Touchscreen</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>Seamless Plug-and-Play with iM/V Series</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>Built-in Li-ion Battery for Continuous Transport</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>iSEAP ECG &amp; iMAT SpO2 Algorithms</div>
+                    </div>
+                    <button type="button" class="btn text-white rounded-pill px-4 py-2 fw-semibold" data-bs-toggle="modal" data-bs-target="#modal-im20" style="background-color: #27ae60; border: none;">
+                        <i class="fa fa-list-ul me-2"></i>View Specifications
+                    </button>
+                </div>
+            </div>
+
+            <!-- 2. V6 -->
+            <div class="row g-5 align-items-center flex-lg-row-reverse">
+                <div class="col-lg-5">
+                    <div class="rounded-4 p-4 d-flex align-items-center justify-content-center shadow-sm border bg-white" style="height: 320px;">
+                        <img src="../img/MonitorPatient-V6-product.jpg" class="img-fluid" style="max-height: 260px; object-fit: contain;" alt="EDAN V6 Modular Patient Monitor">
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <span class="badge rounded-pill px-3 py-2 mb-2 text-uppercase fw-bold" style="background-color: #e8f8f0; color: #1e8449; letter-spacing: 1px;">
+                        High-Acuity Modular System
+                    </span>
+                    <h2 class="fw-bold text-dark mb-3" style="font-family: Georgia, serif;">
+                        V6 Modular Patient Monitor
+                    </h2>
+                    <p class="text-muted mb-4" style="line-height: 1.7;">
+                        Sistem pemantauan pasien modular fleksibel dengan rak ekspansi multi-slot untuk parameter hemodinamik lanjutan seperti IBP, CO2, Anesthetic Gas (AG), BIS, dan Cardiac Output di ruang operasi maupun ICU.
+                    </p>
+                    <div class="row g-2 mb-4 small">
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>Expandable Multi-Slot Module Rack</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>Fanless Silent Design for Sterile OR/ICU</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>Advanced Hemodynamic &amp; Gas Monitoring</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>Bidirectional HL7 &amp; Central Station Link</div>
+                    </div>
+                    <button type="button" class="btn text-white rounded-pill px-4 py-2 fw-semibold" data-bs-toggle="modal" data-bs-target="#modal-v6" style="background-color: #27ae60; border: none;">
+                        <i class="fa fa-list-ul me-2"></i>View Specifications
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ==========================================
+             TAB 2: COMPACT PATIENT MONITOR (iV12/iV15, iV100, iX10/12/15, CX15/12/10, X12/X10)
+             ========================================== -->
+        <div id="tab-content-compact" class="mon-tab-panel" style="display: none;">
+
+            <!-- 1. iV12, iV15 -->
+            <div class="row g-5 align-items-center mb-5 pb-5 border-bottom">
+                <div class="col-lg-5">
+                    <div class="rounded-4 p-4 d-flex align-items-center justify-content-center shadow-sm border bg-white" style="height: 320px;">
+                        <img src="../img/MonitorPatient-iV12,iV15-product.jpg" class="img-fluid" style="max-height: 260px; object-fit: contain;" alt="EDAN iV12, iV15 Patient Monitor">
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <span class="badge rounded-pill px-3 py-2 mb-2 text-uppercase fw-bold" style="background-color: #e8f8f0; color: #1e8449; letter-spacing: 1px;">
+                        Flagship Compact Series
+                    </span>
+                    <h2 class="fw-bold text-dark mb-3" style="font-family: Georgia, serif;">
+                        iV12 / iV15 Patient Monitor Series
+                    </h2>
+                    <p class="text-muted mb-4" style="line-height: 1.7;">
+                        Monitor pasien seri iV dengan layar sentuh kapasitif lebar, desain tanpa kipas (*fanless*) yang higienis, serta dukungan modul plug-and-play untuk kebutuhan pemantauan kritis di berbagai unit perawatan.
+                    </p>
+                    <div class="row g-2 mb-4 small">
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>12.1-inch / 15.6-inch Capacitive Touchscreen</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>Ultra-Slim Fanless &amp; Anti-Microbial Housing</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>12-Lead ECG, IBP, EtCO2 &amp; AG Options</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>Clinical Assistive Applications (CAA)</div>
+                    </div>
+                    <button type="button" class="btn text-white rounded-pill px-4 py-2 fw-semibold" data-bs-toggle="modal" data-bs-target="#modal-iv12" style="background-color: #27ae60; border: none;">
+                        <i class="fa fa-list-ul me-2"></i>View Specifications
+                    </button>
+                </div>
+            </div>
+
+            <!-- 2. iV 100 -->
+            <div class="row g-5 align-items-center mb-5 pb-5 border-bottom flex-lg-row-reverse">
+                <div class="col-lg-5">
+                    <div class="rounded-4 p-4 d-flex align-items-center justify-content-center shadow-sm border bg-white" style="height: 320px;">
+                        <img src="../img/MonitorPatient-iV100-product.jpg" class="img-fluid" style="max-height: 260px; object-fit: contain;" alt="EDAN iV 100 Patient Monitor">
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <span class="badge rounded-pill px-3 py-2 mb-2 text-uppercase fw-bold" style="background-color: #e8f8f0; color: #1e8449; letter-spacing: 1px;">
+                        Versatile Bedside Monitor
+                    </span>
+                    <h2 class="fw-bold text-dark mb-3" style="font-family: Georgia, serif;">
+                        iV 100 Patient Monitor
+                    </h2>
+                    <p class="text-muted mb-4" style="line-height: 1.7;">
+                        Monitor pasien multi-parameter modern yang menggabungkan antarmuka gestur intuitif dengan stabilitas pengukuran tinggi untuk pasien dewasa, pediatrik, hingga neonatus.
+                    </p>
+                    <div class="row g-2 mb-4 small">
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>Intuitive Multi-Gesture Touch UI</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>Adult, Pediatric &amp; Neonatal Modes</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>Large Font &amp; OxyCRG Dynamic Views</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>Wi-Fi &amp; Wired LAN Networking</div>
+                    </div>
+                    <button type="button" class="btn text-white rounded-pill px-4 py-2 fw-semibold" data-bs-toggle="modal" data-bs-target="#modal-iv100" style="background-color: #27ae60; border: none;">
+                        <i class="fa fa-list-ul me-2"></i>View Specifications
+                    </button>
+                </div>
+            </div>
+
+            <!-- 3. iX10, iX12, iX15 -->
+            <div class="row g-5 align-items-center mb-5 pb-5 border-bottom">
+                <div class="col-lg-5">
+                    <div class="rounded-4 p-4 d-flex align-items-center justify-content-center shadow-sm border bg-white" style="height: 320px;">
+                        <img src="../img/MonitorPatient-iX10, iX12, iX15-product.jpg" class="img-fluid" style="max-height: 260px; object-fit: contain;" alt="EDAN iX10, iX12, iX15 Patient Monitor">
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <span class="badge rounded-pill px-3 py-2 mb-2 text-uppercase fw-bold" style="background-color: #e8f8f0; color: #1e8449; letter-spacing: 1px;">
+                        Next-Gen iX Series
+                    </span>
+                    <h2 class="fw-bold text-dark mb-3" style="font-family: Georgia, serif;">
+                        iX10 / iX12 / iX15 Patient Monitor Series
+                    </h2>
+                    <p class="text-muted mb-4" style="line-height: 1.7;">
+                        Tersedia dalam tiga ukuran layar (10.1", 12.1", dan 15.6") dengan desain bodi tipis tahan cairan pembersih, menghadirkan performa klinis andal untuk bangsal umum, IGD, dan ruang pemulihan.
+                    </p>
+                    <div class="row g-2 mb-4 small">
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>10.1" / 12.1" / 15.6" HD Display Options</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>Low Power Consumption &amp; Fanless Design</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>Optional Masimo / Nellcor SpO2 &amp; EtCO2</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>Built-in Thermal Recorder &amp; Barcode Support</div>
+                    </div>
+                    <button type="button" class="btn text-white rounded-pill px-4 py-2 fw-semibold" data-bs-toggle="modal" data-bs-target="#modal-ix" style="background-color: #27ae60; border: none;">
+                        <i class="fa fa-list-ul me-2"></i>View Specifications
+                    </button>
+                </div>
+            </div>
+
+            <!-- 4. CX15, CX12, CX10 -->
+            <div class="row g-5 align-items-center mb-5 pb-5 border-bottom flex-lg-row-reverse">
+                <div class="col-lg-5">
+                    <div class="rounded-4 p-4 d-flex align-items-center justify-content-center shadow-sm border bg-white" style="height: 320px;">
+                        <img src="../img/MonitorPatient-CX15, CX12, CX10-product.jpg" class="img-fluid" style="max-height: 260px; object-fit: contain;" alt="EDAN CX15, CX12, CX10 Patient Monitor">
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <span class="badge rounded-pill px-3 py-2 mb-2 text-uppercase fw-bold" style="background-color: #e8f8f0; color: #1e8449; letter-spacing: 1px;">
+                        Clinical Excellence CX Series
+                    </span>
+                    <h2 class="fw-bold text-dark mb-3" style="font-family: Georgia, serif;">
+                        CX15 / CX12 / CX10 Patient Monitor Series
+                    </h2>
+                    <p class="text-muted mb-4" style="line-height: 1.7;">
+                        Rangkaian monitor pasien serbaguna dengan pilihan ukuran layar lengkap, algoritma anti-interferensi tinggi pada NIBP dan SpO2, serta kemudahan integrasi ke jaringan rumah sakit.
+                    </p>
+                    <div class="row g-2 mb-4 small">
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>15" / 12.1" / 10.1" Wide Viewing Angle Screen</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>Motion-Tolerant iMAT SpO2 &amp; iCUFS NIBP</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>240-Hour Trend Review &amp; Alarm Storage</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>Wall Mount, Rolling Stand &amp; Bedrail Hook</div>
+                    </div>
+                    <button type="button" class="btn text-white rounded-pill px-4 py-2 fw-semibold" data-bs-toggle="modal" data-bs-target="#modal-cx" style="background-color: #27ae60; border: none;">
+                        <i class="fa fa-list-ul me-2"></i>View Specifications
+                    </button>
+                </div>
+            </div>
+
+            <!-- 5. X12, X10 -->
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-5">
+                    <div class="rounded-4 p-4 d-flex align-items-center justify-content-center shadow-sm border bg-white" style="height: 320px;">
+                        <img src="../img/MonitorPatient-X12, X10-product.jpg" class="img-fluid" style="max-height: 260px; object-fit: contain;" alt="EDAN X12, X10 Patient Monitor">
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <span class="badge rounded-pill px-3 py-2 mb-2 text-uppercase fw-bold" style="background-color: #e8f8f0; color: #1e8449; letter-spacing: 1px;">
+                        Essential Compact X Series
+                    </span>
+                    <h2 class="fw-bold text-dark mb-3" style="font-family: Georgia, serif;">
+                        X12 / X10 Patient Monitor Series
+                    </h2>
+                    <p class="text-muted mb-4" style="line-height: 1.7;">
+                        Monitor pasien ekonomis berdesain ultra-tipis dan ringan dengan parameter dasar komprehensif (ECG, RESP, SpO2, NIBP, TEMP) untuk klinik rawat inap, puskesmas, dan ruang observasi.
+                    </p>
+                    <div class="row g-2 mb-4 small">
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>12.1" &amp; 10.1" High-Brightness TFT Display</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>Ultra-Thin &amp; Lightweight Portable Body</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>Defibrillation &amp; Electrosurgical Protection</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>Long-Life Rechargeable Li-ion Battery</div>
+                    </div>
+                    <button type="button" class="btn text-white rounded-pill px-4 py-2 fw-semibold" data-bs-toggle="modal" data-bs-target="#modal-x" style="background-color: #27ae60; border: none;">
+                        <i class="fa fa-list-ul me-2"></i>View Specifications
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ==========================================
+             TAB 3: VITAL SIGNS (iM3, H100B)
+             ========================================== -->
+        <div id="tab-content-vitals" class="mon-tab-panel" style="display: none;">
+
+            <!-- 1. iM3 -->
+            <div class="row g-5 align-items-center mb-5 pb-5 border-bottom">
+                <div class="col-lg-5">
+                    <div class="rounded-4 p-4 d-flex align-items-center justify-content-center shadow-sm border bg-white" style="height: 320px;">
+                        <img src="../img/MonitorPatient-iM3-product.jpg" class="img-fluid" style="max-height: 260px; object-fit: contain;" alt="EDAN iM3 Vital Signs Monitor">
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <span class="badge rounded-pill px-3 py-2 mb-2 text-uppercase fw-bold" style="background-color: #e8f8f0; color: #1e8449; letter-spacing: 1px;">
+                        Clinical Vital Signs Monitor
+                    </span>
+                    <h2 class="fw-bold text-dark mb-3" style="font-family: Georgia, serif;">
+                        iM3 Vital Signs Monitor
+                    </h2>
+                    <p class="text-muted mb-4" style="line-height: 1.7;">
+                        Monitor tanda vital modern berlayar sentuh untuk pemeriksaan cepat (spot-check) maupun pemantauan berkelanjutan (NIBP, SpO2, suhu cepat) dengan dukungan EWS (Early Warning Score) otomatis.
+                    </p>
+                    <div class="row g-2 mb-4 small">
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>8-inch High-Resolution Color Touchscreen</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>Built-in Early Warning Score (EWS) System</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>Quick Tympanic / Infrared Thermometer Option</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>Wi-Fi Direct EMR / HIS Data Transfer</div>
+                    </div>
+                    <button type="button" class="btn text-white rounded-pill px-4 py-2 fw-semibold" data-bs-toggle="modal" data-bs-target="#modal-im3" style="background-color: #27ae60; border: none;">
+                        <i class="fa fa-list-ul me-2"></i>View Specifications
+                    </button>
+                </div>
+            </div>
+
+            <!-- 2. H100B -->
+            <div class="row g-5 align-items-center flex-lg-row-reverse">
+                <div class="col-lg-5">
+                    <div class="rounded-4 p-4 d-flex align-items-center justify-content-center shadow-sm border bg-white" style="height: 320px;">
+                        <img src="../img/MonitorPatient-H100B-product.jpg" class="img-fluid" style="max-height: 260px; object-fit: contain;" alt="EDAN H100B Handheld Pulse Oximeter">
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <span class="badge rounded-pill px-3 py-2 mb-2 text-uppercase fw-bold" style="background-color: #e8f8f0; color: #1e8449; letter-spacing: 1px;">
+                        Handheld Pulse Oximeter
+                    </span>
+                    <h2 class="fw-bold text-dark mb-3" style="font-family: Georgia, serif;">
+                        H100B Handheld Pulse Oximeter
+                    </h2>
+                    <p class="text-muted mb-4" style="line-height: 1.7;">
+                        Pulse oximeter genggam berakurasi klinis dengan tampilan gelombang plethysmogram real-time dan indeks perfusi (PI), tangguh untuk pemeriksaan cepat di poli rawat jalan, ambulans, maupun kunjungan rumah.
+                    </p>
+                    <div class="row g-2 mb-4 small">
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>SpO2, Pulse Rate &amp; Perfusion Index (PI)</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>Real-Time Plethysmogram &amp; Trend Display</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>Up to 300 Hours Patient Data Storage</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>48-Hour Battery Operation (4x AA / Ni-MH)</div>
+                    </div>
+                    <button type="button" class="btn text-white rounded-pill px-4 py-2 fw-semibold" data-bs-toggle="modal" data-bs-target="#modal-h100b" style="background-color: #27ae60; border: none;">
+                        <i class="fa fa-list-ul me-2"></i>View Specifications
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ==========================================
+             TAB 4: TELEMETRY & IT (MFM-CSM)
+             ========================================== -->
+        <div id="tab-content-telemetry" class="mon-tab-panel" style="display: none;">
+
+            <!-- 1. MFM-CSM -->
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-5">
+                    <div class="rounded-4 p-4 d-flex align-items-center justify-content-center shadow-sm border bg-white" style="height: 320px;">
+                        <img src="../img/MonitorPatient-MFM-CSM-product.jpg" class="img-fluid" style="max-height: 260px; object-fit: contain;" alt="EDAN MFM-CSM Central Monitoring System">
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <span class="badge rounded-pill px-3 py-2 mb-2 text-uppercase fw-bold" style="background-color: #e8f8f0; color: #1e8449; letter-spacing: 1px;">
+                        Central Surveillance Station
+                    </span>
+                    <h2 class="fw-bold text-dark mb-3" style="font-family: Georgia, serif;">
+                        MFM-CSM Central Monitoring System
+                    </h2>
+                    <p class="text-muted mb-4" style="line-height: 1.7;">
+                        Sistem stasiun pemantauan terpusat di nurse station yang mampu memantau hingga 64 pasien secara bersamaan secara real-time, lengkap dengan tinjauan gelombang full-disclosure dan integrasi HL7 HIS/EMR.
+                    </p>
+                    <div class="row g-2 mb-4 small">
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>Simultaneous Monitoring up to 64 Beds</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>Dual-Screen Support &amp; Bidirectional Control</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>240-Hour Full-Disclosure Waveform Review</div>
+                        <div class="col-sm-6"><i class="fa fa-check-circle text-success me-2"></i>Standard HL7 Gateway to Hospital HIS/EMR</div>
+                    </div>
+                    <button type="button" class="btn text-white rounded-pill px-4 py-2 fw-semibold" data-bs-toggle="modal" data-bs-target="#modal-mfmcsm" style="background-color: #27ae60; border: none;">
+                        <i class="fa fa-list-ul me-2"></i>View Specifications
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
     </div>
 </div>
 
-    <!-- Product Detail Content Start -->
-    <div class="container-xxl py-5">
-        <div class="container">
-            <div class="row g-5 align-items-center">
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <img class="img-fluid rounded-4 shadow" src="../img/MonitorPatient-iM20-Putih.jpg" alt="Patient Monitoring Product">
-                </div>
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.3s">
-                    <h5 class="text-primary fw-bold text-uppercase">Product Details</h5>
-                    <h1 class="mb-4">iM Series Modular Patient Monitor</h1>
-                    <p class="mb-4">Sistem pemantauan tanda-tanda vital pasien secara real-time yang dirancang untuk ruang ICU, NICU, dan kamar operasi. Dilengkapi dengan tampilan layar sentuh responsif, deteksi aritmia presisi, serta konektivitas sistem informasi rumah sakit (HIS/LIS).</p>
-                    <a class="btn btn-primary rounded-pill py-3 px-5" href="../contact.html">Contact Sales</a>
-                </div>
+<!-- ==========================================
+     PATIENT MONITORING SPECIFICATION MODALS (Close & Contact Sales Only)
+     ========================================== -->
+
+<!-- Modal iM20 -->
+<div class="modal fade" id="modal-im20" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4 shadow">
+            <div class="modal-header border-bottom px-4 py-3">
+                <h5 class="modal-title fw-bold text-dark">EDAN iM20 — Technical Specifications</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4">
+                <table class="table table-bordered small mb-0">
+                    <tbody>
+                        <tr><th class="bg-light" style="width: 35%;">Role &amp; Compatibility</th><td>2-in-1 Transport Monitor &amp; Plug-and-Play Parameter Module</td></tr>
+                        <tr><th class="bg-light">Display</th><td>5-inch high-resolution color TFT touchscreen</td></tr>
+                        <tr><th class="bg-light">Standard Parameters</th><td>3/5/12-lead ECG, RESP, SpO2, NIBP, 2-TEMP, IBP, EtCO2</td></tr>
+                        <tr><th class="bg-light">Battery &amp; Weight</th><td>Built-in Li-ion battery (~1.5 kg ultra-portable body)</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="modal-footer border-top px-4 py-3">
+                <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+                <a href="../contact.html" class="btn text-white rounded-pill px-4" style="background-color: #27ae60; border: none;">Contact Sales</a>
             </div>
         </div>
     </div>
-    <!-- Product Detail Content End -->
+</div>
+
+<!-- Modal V6 -->
+<div class="modal fade" id="modal-v6" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4 shadow">
+            <div class="modal-header border-bottom px-4 py-3">
+                <h5 class="modal-title fw-bold text-dark">EDAN V6 — Technical Specifications</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4">
+                <table class="table table-bordered small mb-0">
+                    <tbody>
+                        <tr><th class="bg-light" style="width: 35%;">Architecture</th><td>Modular patient monitor with multi-slot plug-in module rack</td></tr>
+                        <tr><th class="bg-light">Advanced Modules</th><td>IBP, Mainstream/Sidestream EtCO2, Multi-Gas/O2, BIS, Cardiac Output (C.O.)</td></tr>
+                        <tr><th class="bg-light">Cooling Design</th><td>Fanless silent cooling for ICU and Operating Room environments</td></tr>
+                        <tr><th class="bg-light">Connectivity</th><td>LAN, Wi-Fi, HL7 protocol, MFM-CSM Central Station</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="modal-footer border-top px-4 py-3">
+                <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+                <a href="../contact.html" class="btn text-white rounded-pill px-4" style="background-color: #27ae60; border: none;">Contact Sales</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal iV12/iV15 -->
+<div class="modal fade" id="modal-iv12" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4 shadow">
+            <div class="modal-header border-bottom px-4 py-3">
+                <h5 class="modal-title fw-bold text-dark">EDAN iV12 / iV15 — Technical Specifications</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4">
+                <table class="table table-bordered small mb-0">
+                    <tbody>
+                        <tr><th class="bg-light" style="width: 35%;">Display</th><td>12.1-inch (iV12) / 15.6-inch (iV15) HD capacitive touchscreen</td></tr>
+                        <tr><th class="bg-light">Standard Parameters</th><td>3/5/12-lead ECG, RESP, iMAT SpO2, NIBP, 2-TEMP, PR</td></tr>
+                        <tr><th class="bg-light">Optional Modules</th><td>Masimo/Nellcor SpO2, IBP, EtCO2, Anesthetic Gas, Cardiac Output</td></tr>
+                        <tr><th class="bg-light">Clinical Tools</th><td>Arrhythmia &amp; ST analysis, drug dose calculation, hemodynamic calculation</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="modal-footer border-top px-4 py-3">
+                <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+                <a href="../contact.html" class="btn text-white rounded-pill px-4" style="background-color: #27ae60; border: none;">Contact Sales</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal iV 100 -->
+<div class="modal fade" id="modal-iv100" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4 shadow">
+            <div class="modal-header border-bottom px-4 py-3">
+                <h5 class="modal-title fw-bold text-dark">EDAN iV 100 — Technical Specifications</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4">
+                <table class="table table-bordered small mb-0">
+                    <tbody>
+                        <tr><th class="bg-light" style="width: 35%;">Patient Categories</th><td>Adult, Pediatric, and Neonatal clinical modes</td></tr>
+                        <tr><th class="bg-light">Display Views</th><td>Standard, Large Font, OxyCRG, Trend Table, and Other-Bed View</td></tr>
+                        <tr><th class="bg-light">Data Storage</th><td>240 hours trend data, 1,200 NIBP measurements, 200 alarm events</td></tr>
+                        <tr><th class="bg-light">Connectivity</th><td>Wi-Fi, Ethernet, USB export, Nurse Call, VGA/HDMI output</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="modal-footer border-top px-4 py-3">
+                <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+                <a href="../contact.html" class="btn text-white rounded-pill px-4" style="background-color: #27ae60; border: none;">Contact Sales</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal iX10/iX12/iX15 -->
+<div class="modal fade" id="modal-ix" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4 shadow">
+            <div class="modal-header border-bottom px-4 py-3">
+                <h5 class="modal-title fw-bold text-dark">EDAN iX10 / iX12 / iX15 — Technical Specifications</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4">
+                <table class="table table-bordered small mb-0">
+                    <tbody>
+                        <tr><th class="bg-light" style="width: 35%;">Screen Options</th><td>10.1" (iX10), 12.1" (iX12), 15.6" (iX15) high-resolution LCD</td></tr>
+                        <tr><th class="bg-light">Housing Design</th><td>Fanless, chemical-resistant housing with integrated carrying handle</td></tr>
+                        <tr><th class="bg-light">Parameters</th><td>ECG, RESP, SpO2, NIBP, TEMP; optional IBP &amp; EtCO2</td></tr>
+                        <tr><th class="bg-light">Accessories</th><td>Built-in 3-channel thermal recorder, barcode scanner support</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="modal-footer border-top px-4 py-3">
+                <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+                <a href="../contact.html" class="btn text-white rounded-pill px-4" style="background-color: #27ae60; border: none;">Contact Sales</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal CX15/CX12/CX10 -->
+<div class="modal fade" id="modal-cx" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4 shadow">
+            <div class="modal-header border-bottom px-4 py-3">
+                <h5 class="modal-title fw-bold text-dark">EDAN CX15 / CX12 / CX10 — Technical Specifications</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4">
+                <table class="table table-bordered small mb-0">
+                    <tbody>
+                        <tr><th class="bg-light" style="width: 35%;">Screen Options</th><td>15" (CX15), 12.1" (CX12), 10.1" (CX10) color TFT display</td></tr>
+                        <tr><th class="bg-light">Algorithms</th><td>iSEAP ECG, iMAT SpO2 (low perfusion &amp; motion resistance), iCUFS NIBP</td></tr>
+                        <tr><th class="bg-light">Memory</th><td>240-hour graphic &amp; tabular trends, 48-hour full-disclosure waveforms</td></tr>
+                        <tr><th class="bg-light">Mounting</th><td>Compatible with wall mount, rolling trolley, and bedside rail</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="modal-footer border-top px-4 py-3">
+                <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+                <a href="../contact.html" class="btn text-white rounded-pill px-4" style="background-color: #27ae60; border: none;">Contact Sales</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal X12/X10 -->
+<div class="modal fade" id="modal-x" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4 shadow">
+            <div class="modal-header border-bottom px-4 py-3">
+                <h5 class="modal-title fw-bold text-dark">EDAN X12 / X10 — Technical Specifications</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4">
+                <table class="table table-bordered small mb-0">
+                    <tbody>
+                        <tr><th class="bg-light" style="width: 35%;">Display</th><td>12.1-inch (X12) / 10.1-inch (X10) wide-angle TFT screen</td></tr>
+                        <tr><th class="bg-light">Standard Parameters</th><td>3/5-lead ECG, RESP, SpO2, NIBP, 2-TEMP, PR</td></tr>
+                        <tr><th class="bg-light">Safety Protection</th><td>Defibrillation protection &amp; electrosurgical interference suppression</td></tr>
+                        <tr><th class="bg-light">Battery</th><td>Rechargeable Li-ion battery (up to 4 hours continuous runtime)</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="modal-footer border-top px-4 py-3">
+                <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+                <a href="../contact.html" class="btn text-white rounded-pill px-4" style="background-color: #27ae60; border: none;">Contact Sales</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal iM3 -->
+<div class="modal fade" id="modal-im3" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4 shadow">
+            <div class="modal-header border-bottom px-4 py-3">
+                <h5 class="modal-title fw-bold text-dark">EDAN iM3 — Technical Specifications</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4">
+                <table class="table table-bordered small mb-0">
+                    <tbody>
+                        <tr><th class="bg-light" style="width: 35%;">Operation Modes</th><td>Spot-Check Mode &amp; Continuous Monitoring Mode</td></tr>
+                        <tr><th class="bg-light">Parameters</th><td>NIBP, SpO2 (EDAN / Nellcor / Masimo), Quick Predictive / Infrared TEMP</td></tr>
+                        <tr><th class="bg-light">Clinical Decision</th><td>Automated EWS (NEWS / MEWS / PEWS) scoring with escalation prompts</td></tr>
+                        <tr><th class="bg-light">Connectivity</th><td>Wi-Fi, LAN, HL7 direct integration with hospital EMR/HIS</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="modal-footer border-top px-4 py-3">
+                <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+                <a href="../contact.html" class="btn text-white rounded-pill px-4" style="background-color: #27ae60; border: none;">Contact Sales</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal H100B -->
+<div class="modal fade" id="modal-h100b" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4 shadow">
+            <div class="modal-header border-bottom px-4 py-3">
+                <h5 class="modal-title fw-bold text-dark">EDAN H100B — Technical Specifications</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4">
+                <table class="table table-bordered small mb-0">
+                    <tbody>
+                        <tr><th class="bg-light" style="width: 35%;">Measurements</th><td>Functional Oxygen Saturation (SpO2), Pulse Rate (PR), Perfusion Index (PI)</td></tr>
+                        <tr><th class="bg-light">Display</th><td>Backlit LCD showing numeric values, pulse bar, and plethysmogram waveform</td></tr>
+                        <tr><th class="bg-light">Data Memory</th><td>Up to 100 patient IDs and 300 hours of continuous data storage</td></tr>
+                        <tr><th class="bg-light">Power Supply</th><td>4x AA alkaline or Ni-MH rechargeable batteries (up to 48 hours)</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="modal-footer border-top px-4 py-3">
+                <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+                <a href="../contact.html" class="btn text-white rounded-pill px-4" style="background-color: #27ae60; border: none;">Contact Sales</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal MFM-CSM -->
+<div class="modal fade" id="modal-mfmcsm" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4 shadow">
+            <div class="modal-header border-bottom px-4 py-3">
+                <h5 class="modal-title fw-bold text-dark">EDAN MFM-CSM — Technical Specifications</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4">
+                <table class="table table-bordered small mb-0">
+                    <tbody>
+                        <tr><th class="bg-light" style="width: 35%;">Monitoring Capacity</th><td>Up to 64 bedside monitors simultaneously (32 beds per screen, dual-display)</td></tr>
+                        <tr><th class="bg-light">Data Review</th><td>240 hours full-disclosure waveforms, 240 hours trends, 720 arrhythmia events</td></tr>
+                        <tr><th class="bg-light">Bidirectional Control</th><td>Remote NIBP start/stop, alarm limit setup, and patient admission from nurse station</td></tr>
+                        <tr><th class="bg-light">Hospital Integration</th><td>Standard HL7 interface for EMR/HIS and mobile view client support</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="modal-footer border-top px-4 py-3">
+                <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+                <a href="../contact.html" class="btn text-white rounded-pill px-4" style="background-color: #27ae60; border: none;">Contact Sales</a>
+            </div>
+        </div>
+    </div>
+</div>
 
     <!-- Footer Start (PT NMI Style) -->
     <div class="container-fluid footer py-5 wow fadeIn" data-wow-delay="0.2s" style="background: #111111; color: #a0a0a0;">
@@ -288,6 +904,30 @@
         }
     </script>
     <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+    <script>
+        function switchMonTab(tabName) {
+            const tabs = ['modular', 'compact', 'vitals', 'telemetry'];
+            tabs.forEach(function(name) {
+                const panel = document.getElementById('tab-content-' + name);
+                const btn = document.getElementById('tab-btn-' + name);
+                if (!panel || !btn) return;
+
+                if (name === tabName) {
+                    panel.style.display = 'block';
+                    panel.classList.remove('mon-tab-panel');
+                    void panel.offsetWidth;
+                    panel.classList.add('mon-tab-panel');
+                    btn.classList.add('active');
+                } else {
+                    panel.style.display = 'none';
+                    btn.classList.remove('active');
+                }
+            });
+        }
+    </script>
+</body>
+</html>
 </body>
 
 </html>
